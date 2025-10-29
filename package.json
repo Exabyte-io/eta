@@ -38,8 +38,7 @@
     "lint": "biome check --error-on-warnings",
     "format": "biome format --write",
     "test": "vitest run --coverage",
-    "size": "size-limit",
-    "postinstall": "npm run build"
+    "size": "size-limit"
   },
   "author": "Ben Gubler <nebrelbug@gmail.com>",
   "funding": "https://github.com/bgub/eta?sponsor=1",

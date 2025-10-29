@@ -10,7 +10,5 @@ compiled
 .rpt2_cache
 docs
 
-dist
-
 package-lock.json
 yarn.lock
