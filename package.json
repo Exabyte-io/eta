@@ -30,7 +30,10 @@
   "browser": "./dist/core.js",
   "sideEffects": false,
   "files": [
-    "dist"
+    "dist",
+    "core.js",
+    "index.js",
+    "*.d.ts"
   ],
   "scripts": {
     "build": "tsdown",
