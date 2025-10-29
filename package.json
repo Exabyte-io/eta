@@ -17,10 +17,12 @@
   "exports": {
     ".": {
       "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
       "types": "./index.d.ts"
     },
     "./core": {
       "import": "./dist/core.js",
+      "require": "./dist/core.cjs",
       "types": "./dist/core.d.ts"
     }
   },
@@ -36,7 +38,8 @@
     "lint": "biome check --error-on-warnings",
     "format": "biome format --write",
     "test": "vitest run --coverage",
-    "size": "size-limit"
+    "size": "size-limit",
+    "postinstall": "npm run build"
   },
   "author": "Ben Gubler <nebrelbug@gmail.com>",
   "funding": "https://github.com/bgub/eta?sponsor=1",
